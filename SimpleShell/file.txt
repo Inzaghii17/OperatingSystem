@@ -1,0 +1,7 @@
+Dog 
+Cat
+Mouse
+Cat
+Dog
+Dog
+Rat
